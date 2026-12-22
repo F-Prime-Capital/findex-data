@@ -1,13 +1,13 @@
 Ticker,Disruptor,Name,Total Payments Volume ($B),TPV Growth,Revenue as % of TPV (gross),Revenue as % of TPV (net),Take Rate,Payments Volume/EV
-ADYEN.AS,Disruptor,Adyen,"$1,807",0.19,,0.17%,,122.6
+ADYEN.AS,Disruptor,Adyen,"$1,807",0.19,,0.17%,,116.4
 DLO,Disruptor,dLocal,$55,0.76,2.45%,0.84%,,19.9
-CPAY,Disruptor,Corpay,$326,0.66,1.54%,1.22%,0.58%,8.4
+CPAY,Disruptor,Corpay,$326,0.66,1.54%,1.22%,0.58%,8.6
 FLYW,Disruptor,Flywire,$43,0.33,1.67%,0.96%,1.66%,18.8
 LSPD,Disruptor,Lightspeed POS,$42,0.18,2.95%,1.27%,1.90%,47.9
 MQ,Disruptor,Marqeta,$439,0.33,0.15%,0.11%,0.14%,432.2
 MELI,Disruptor,MercadoLibre,$343,0.48,10.26%,4.38%,5.71%,4.2
 NAVN,Disruptor,Navan,$11,0.43,7.51%,5.45%,7.05%,1.3
-PAGS,Disruptor,PagBank,$101,0.06,3.86%,0.49%,1.54%,85.4
+PAGS,Disruptor,PagBank,$101,0.06,3.86%,0.49%,1.54%,79.7
 PAY,Disruptor,Paymentus,,,,,,0.0
 PAYP,Disruptor,PayPay,$132,0.19,1.98%,1.54%,1.64%,0.2
 PICS,Disruptor,PicS,$118,0.39,2.16%,1.27%,0.37%,-158.2
